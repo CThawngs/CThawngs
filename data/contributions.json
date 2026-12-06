@@ -2,41 +2,6 @@
  "user": "CThawngs",
  "days": [
   {
-   "date": "2025-11-30",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-01",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-02",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-03",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-04",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-05",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-06",
-   "count": 0,
-   "level": 0
-  },
-  {
    "date": "2025-12-07",
    "count": 0,
    "level": 0
@@ -1855,11 +1820,16 @@
    "date": "2026-12-05",
    "count": 17,
    "level": 2
+  },
+  {
+   "date": "2026-12-06",
+   "count": 21,
+   "level": 2
   }
  ],
- "total": 1419,
+ "total": 1440,
  "longest_streak": 46,
- "current_streak": 20,
+ "current_streak": 21,
  "best_day": "2026-08-26",
  "best_count": 57
 }

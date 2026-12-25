@@ -1803,12 +1803,12 @@
   },
   {
    "date": "2026-12-16",
-   "count": 192,
+   "count": 195,
    "level": 4
   },
   {
    "date": "2026-12-17",
-   "count": 98,
+   "count": 100,
    "level": 4
   },
   {
@@ -1818,12 +1818,12 @@
   },
   {
    "date": "2026-12-19",
-   "count": 15,
+   "count": 16,
    "level": 2
   },
   {
    "date": "2026-12-20",
-   "count": 24,
+   "count": 26,
    "level": 2
   },
   {
@@ -1843,13 +1843,18 @@
   },
   {
    "date": "2026-12-24",
-   "count": 0,
-   "level": 0
+   "count": 4,
+   "level": 1
+  },
+  {
+   "date": "2026-12-25",
+   "count": 4,
+   "level": 1
   }
  ],
- "total": 1842,
+ "total": 1858,
  "longest_streak": 39,
- "current_streak": 0,
+ "current_streak": 2,
  "best_day": "2026-12-16",
- "best_count": 192
+ "best_count": 195
 }

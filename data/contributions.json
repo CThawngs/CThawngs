@@ -1845,11 +1845,16 @@
    "date": "2026-12-31",
    "count": 0,
    "level": 0
+  },
+  {
+   "date": "2027-01-01",
+   "count": 1,
+   "level": 1
   }
  ],
- "total": 1925,
+ "total": 1926,
  "longest_streak": 39,
- "current_streak": 4,
+ "current_streak": 1,
  "best_day": "2026-12-16",
  "best_count": 195
 }
